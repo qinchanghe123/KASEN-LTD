@@ -6,6 +6,12 @@
 
     <title>KASEN LTD | 嘉盛建筑</title>
 
+    <!-- Website icon / favicon -->
+    <link rel="icon" type="image/png" href="https://img.dingliuads.com/file/1788578493635_image.png">
+    <link rel="shortcut icon" type="image/png" href="https://img.dingliuads.com/file/1788578493635_image.png">
+    <link rel="apple-touch-icon" href="https://img.dingliuads.com/file/1788578493635_image.png">
+    <meta property="og:image" content="https://img.dingliuads.com/file/1788577858385_image.png">
+
     <meta
         name="description"
         content="KASEN LTD 嘉盛建筑 - Professional construction solutions focused on quality, integrity, reliability and professional project delivery."
@@ -155,22 +161,18 @@
         .logo {
             position: relative;
             z-index: 1002;
-            display: flex;
+            display: inline-flex;
             align-items: center;
-            gap: 14px;
+            gap: 12px;
             color: var(--white);
         }
 
-        .logo-symbol {
-            display: grid;
-            place-items: center;
+        .logo-image {
             width: 46px;
             height: 46px;
-            border: 1px solid rgba(255, 255, 255, 0.45);
-            font-family: "Montserrat", sans-serif;
-            font-size: 21px;
-            font-weight: 700;
-            letter-spacing: -0.06em;
+            flex: 0 0 46px;
+            object-fit: contain;
+            display: block;
         }
 
         .logo-text strong {
@@ -1217,9 +1219,14 @@
                 padding: 82px 0;
             }
 
-            .logo-symbol {
+            .logo-image {
                 width: 40px;
                 height: 40px;
+                flex-basis: 40px;
+            }
+
+            .logo {
+                gap: 10px;
             }
 
             .logo-text strong {
@@ -1359,9 +1366,12 @@
     <header class="header" id="header">
         <div class="container header-inner">
 
-            <a href="#home" class="logo">
-                <div class="logo-symbol">K</div>
-
+            <a href="#home" class="logo" aria-label="KASEN LTD 嘉盛建筑 Home">
+                <img
+                    class="logo-image"
+                    src="https://img.dingliuads.com/file/1788577858385_image.png"
+                    alt="KASEN LTD logo"
+                >
                 <div class="logo-text">
                     <strong>KASEN LTD</strong>
                     <span>嘉盛建筑</span>
@@ -2540,15 +2550,16 @@
 
                 <div class="footer-brand">
 
-                    <a href="#home" class="logo">
-
-                        <div class="logo-symbol">K</div>
-
+                    <a href="#home" class="logo" aria-label="KASEN LTD 嘉盛建筑 Home">
+                        <img
+                            class="logo-image"
+                            src="https://img.dingliuads.com/file/1788577858385_image.png"
+                            alt="KASEN LTD logo"
+                        >
                         <div class="logo-text">
                             <strong>KASEN LTD</strong>
                             <span>嘉盛建筑</span>
                         </div>
-
                     </a>
 
                     <p
